@@ -554,11 +554,11 @@ export const timelineData = [
     current: true,
   },
   {
-    period: "2023 — Present",
+    period: "2026 — Present",
     type: "Engineering Practice",
     title: "Full Stack Web Developer & Independent Builder",
     organization: "Self-Initiated & Client Projects",
-    location: "Remote / Gujarat, India",
+    location: "Freelence / Gujarat, India",
     details:
       "Architected and delivered diverse commercial and open-source applications, including the Farm Advisory System, ArticleHub CMS, Genuine Forever Containers, and Cue Club Coventry. Specialized in MERN full-stack development, modern UI systems, and responsive web performance.",
     current: true,
